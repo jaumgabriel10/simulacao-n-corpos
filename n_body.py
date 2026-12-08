@@ -3,15 +3,6 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 from matplotlib.widgets import Button, Slider
 
-#como entrar no ambiente:
-#  cd "E:\NeymarJr\Faculdade\Física Computacional"
-# Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-#.\nbody312\Scripts\Activate.ps1
-#como rodar o arquivo: python n_body.py
-
-#Obs.: NÃO MEXA NA ANIMAÇÃO, CAMERA, EJEÇÃO e ÁRVORE. A IA ME AJUDOU COM ISSO, E EU NÃO QUERO QUEBRAR NADA. SÓ MEXA NOS PARÂMETROS ABAIXO.
-#obs.: Ate 50 corpos da pra ter uma ideia, passou disso, a simulação fica lenta. Use até no max 100
-
 G = 1.0
 dt = 0.005
 passos_por_frame = 20
