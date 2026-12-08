@@ -23,7 +23,6 @@ while True:
     except ValueError:
         print("Digite um número inteiro válido.")
 
-#Obs.: essa parte foi inteiramente com ajuda de IA - Aproximação de Barnes-Hut
 class No:
     def __init__(self, indices, centro, meia_largura, profundidade=0):
         self.indices = indices
@@ -64,7 +63,6 @@ class No:
                     No(indices, centro, deslocamento, self.profundidade + 1)
                 )
 
-#Obs.: essa parte foi inteiramente com ajuda de IA - Aproximação de Barnes-Hut
 def construir_arvore():
     minimo = np.min(posicoes, axis=0)
     maximo = np.max(posicoes, axis=0)
@@ -254,7 +252,6 @@ historico_E = []
 historico_erro_E = []
 historico_erro_L = []
 
-#eu tinha esquecido de registrar, rs
 def registrar_historico():
     K, U, E = calcular_energias(posicoes, velocidades)
     L = calcular_momento_angular(posicoes, velocidades)
@@ -365,7 +362,6 @@ def integrar():
     tempo += dt
 
 
-#IA na animação, rs
 def alternar_pausa(evento):
     global pausado
 
@@ -428,13 +424,11 @@ def reiniciar(evento):
     ax_erros.set_xlim(0, 1)
     fig.canvas.draw_idle()
 
-#IA me ajudou com o negocio da camera
 def atualizar_camera():
     centro = calcular_centro_massa()
     largura = ax_orbita.get_xlim()[1] - ax_orbita.get_xlim()[0]
     altura = ax_orbita.get_ylim()[1] - ax_orbita.get_ylim()[0]
 
-    #CM no centro da tela
     ax_orbita.set_xlim(-largura / 2, largura / 2)
     ax_orbita.set_ylim(-altura / 2, altura / 2)
     return centro
